@@ -1,29 +1,48 @@
 'use strict';
-const projects={
-  savvy:{name:'Savvy Analytics',category:'CONSULTING & SYSTEMS',status:'Active practice',summary:'Practical AI transformation for smaller businesses.',purpose:'Connect AI and data work to a business problem people can actually recognize: an unclear decision, a slow process, or a missing capability.',focus:['AI strategy, readiness reviews, and delivery roadmaps.','Analytics, data engineering, and workflow automation.','AI-enabled websites and bounded customer experiences for HVAC and home services.'],state:'Savvy Analytics is my consulting practice. The current small-business focus is HVAC and home services, alongside AI transformation and custom software work for larger teams.'},
-  saint:{name:'SavvyClean / SAINT',category:'DATA QUALITY PRODUCT',status:'In development',summary:'A clearer foundation for reporting, operations, and AI.',purpose:'Make data quality problems visible and give people a way to review proposed cleaning and validation steps before relying on the result.',focus:['Data validation and understandable cleaning behavior.','Reviewable changes and clear human checkpoints.','Data readiness, observability, and governance as product design goals.'],state:'SAINT is an AI-assisted data cleaning and analytics SaaS currently in development.'},
-  cortex:{name:'SavvyCortex',category:'AI BUSINESS OS',status:'In development',summary:'Exploring how AI can coordinate business operations.',purpose:'Bring business objectives, knowledge, and workflows into a more coherent operating system for smaller organizations.',focus:['Coordination across business workflows and AI agents.','Clear permissions, evaluation, and human approval.','An architecture that can grow beyond an internal prototype.'],state:'SavvyCortex is a separate product initiative from SavvyClean / SAINT. It remains in development. Private business administration and internal AIOS infrastructure are separate from this portfolio.'},
-  warfox:{name:'WarFox',category:'WORLD BUILDING & VISUAL DESIGN',status:'Ongoing creative work',summary:'An original 22nd-century universe about humanity and power.',purpose:'Explore identity, augmentation, corporate power, and the consequences of technological change through characters and a consistent speculative world.',focus:['Character development and canon continuity.','Grounded 22nd-century technology and minimalist visual design.','Writing and visual storytelling that keep human choices at the center.'],state:'WarFox is my ongoing creative project. The visual here is original architectural artwork for this portfolio, rather than a released scene or a finished product.'}
-};
-const dialog=document.getElementById('project-dialog');
-document.querySelectorAll('[data-project]').forEach(button=>button.addEventListener('click',()=>{
-  const project=projects[button.dataset.project];
-  document.getElementById('dialog-title').textContent=project.name;
-  document.getElementById('dialog-category').textContent=project.category;
-  document.getElementById('dialog-status').textContent=project.status;
-  document.getElementById('dialog-summary').textContent=project.summary;
-  document.getElementById('dialog-purpose').textContent=project.purpose;
-  document.getElementById('dialog-state').textContent=project.state;
-  document.getElementById('dialog-focus').replaceChildren(...project.focus.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
-  document.getElementById('dialog-email').href='mailto:marvinmckinneyii0@gmail.com?subject='+encodeURIComponent('Let’s talk about '+project.name);
-  document.body.classList.add('dialog-open');
-  dialog.showModal();
-}));
-document.getElementById('dialog-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>document.body.classList.remove('dialog-open'));
-dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
+
+// Use the hero link as the single source for booking destinations.
+const bookingLink = document.getElementById('book-a-conversation');
+document.querySelectorAll('[data-booking-link]').forEach(link => {
+  link.href = bookingLink.href;
+  link.rel = bookingLink.rel;
+});
+
+document.querySelectorAll('[data-image]').forEach(frame => {
+  if (!frame.dataset.image.trim()) return;
+
+  const image = new Image();
+  image.alt = frame.dataset.imageAlt;
+  image.decoding = 'async';
+  image.style.objectPosition = frame.dataset.imagePosition;
+  if (frame.classList.contains('project-cover')) image.loading = 'lazy';
+  image.addEventListener('load', () => { image.classList.add('is-loaded'); }, { once: true });
+  image.addEventListener('error', () => image.remove(), { once: true });
+  // The fixed-size frame is visible before the image and remains on a load failure.
+  image.className = 'configured-image';
+  frame.append(image);
+  image.src = frame.dataset.image;
+});
+
+document.querySelectorAll('[data-project][data-destination]').forEach(project => {
+  const destination = project.dataset.destination.trim();
+  if (!/^https?:\/\//i.test(destination)) return;
+  let url;
+  try {
+    url = new URL(destination);
+  } catch {
+    return;
+  }
+
+  const title = project.querySelector('h3');
+  const link = document.createElement('a');
+  link.href = url.href;
+  link.textContent = title.textContent;
+  title.replaceChildren(link);
+});
+
+document.querySelector('.work-filters').hidden = false;
 document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{
-  document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});
+  document.querySelectorAll('[data-filter]').forEach(b=>{b.setAttribute('aria-pressed',String(b===button));});
   let count=0;
   document.querySelectorAll('[data-category]').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.category!==button.dataset.filter;if(!card.hidden)count++;});
   document.getElementById('filter-status').textContent=count+' project'+(count===1?'':'s')+' shown.';
@@ -36,7 +55,7 @@ function selected(name){return form.querySelector('input[name="'+name+'"]:checke
 function updateStep(focus){
   steps.forEach((step,i)=>step.hidden=i!==currentStep);
   next.disabled=!selected(names[currentStep]);
-  next.innerHTML=currentStep===2?'See my starting point <span aria-hidden="true">↗</span>':'Continue <span aria-hidden="true">→</span>';
+  next.textContent=currentStep===2?'See my starting point':'Continue';
   back.hidden=currentStep===0;
   hint.hidden=currentStep!==0;
   hint.textContent=next.disabled?'Select one to continue.':'Ready when you are.';
@@ -58,14 +77,14 @@ form.addEventListener('submit',event=>{
   form.hidden=true;result.hidden=false;result.focus();
 });
 document.getElementById('brief-reset').addEventListener('click',()=>{
-  form.reset();currentStep=0;currentBrief=null;form.hidden=false;result.hidden=true;document.getElementById('copy-brief').textContent='Copy brief';document.getElementById('copy-status').textContent='';updateStep(true);
+  form.reset();currentStep=0;currentBrief=null;form.hidden=false;result.hidden=true;delete document.getElementById('copy-brief').dataset.feedback;document.getElementById('copy-brief').textContent='Copy brief';document.getElementById('copy-status').textContent='';updateStep(true);
 });
 document.getElementById('copy-brief').addEventListener('click',async()=>{
   if(!currentBrief)return;
   try{
     if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(currentBrief.text);
     else{const field=document.createElement('textarea');field.value=currentBrief.text;field.setAttribute('aria-label','Project brief');field.style.position='fixed';field.style.left='-9999px';document.body.append(field);field.select();const ok=document.execCommand('copy');field.remove();if(!ok)throw new Error('Copy unavailable');}
-    document.getElementById('copy-brief').textContent='Copied ✓';document.getElementById('copy-status').textContent='Project brief copied to your clipboard.';
-  }catch{document.getElementById('copy-status').textContent='Clipboard access is unavailable. Use Email this brief to open the full text in your email app.';document.getElementById('copy-brief').textContent='Use email instead';}
+    document.getElementById('copy-brief').dataset.feedback='success';document.getElementById('copy-brief').textContent='Copied';document.getElementById('copy-status').textContent='Project brief copied to your clipboard.';
+  }catch{document.getElementById('copy-status').textContent='Clipboard access is unavailable. Use Email this brief to open the full text in your email app.';document.getElementById('copy-brief').dataset.feedback='error';document.getElementById('copy-brief').textContent='Retry copy';}
 });
 updateStep(false);
