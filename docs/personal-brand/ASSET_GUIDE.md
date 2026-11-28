@@ -15,7 +15,7 @@ The portrait and the four project records are configured in `docs/index.html`. S
 | Project | Identifier | Default repository path |
 | --- | --- | --- |
 | Savvy Analytics | `savvy` | `docs/assets/images/projects/savvy-analytics.webp` |
-| SavvyClean / SAINT | `saint` | `docs/assets/images/projects/saint.webp` |
+| SAINT | `saint` | `docs/assets/images/projects/saint.webp` |
 | Savvy Cortex | `cortex` | `docs/assets/images/projects/savvy-cortex.webp` |
 | WarFox | `warfox` | `docs/assets/images/projects/warfox.webp` |
 

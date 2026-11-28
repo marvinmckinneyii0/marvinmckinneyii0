@@ -24,7 +24,7 @@
 
 The static architecture, CI, Pages configuration, GitHub profile README, public email and external destination URLs stay in place. The base-path preview mirrors GitHub Pages. The branch changes only the existing page, its local style and behaviors, its presentation assets and these handoff notes. Tooling for validation is external to the repository.
 
-The hero uses the approved headline as positioning alongside existing areas of work. The About heading reuses existing copy. Artwork, filters and project dialogs remain, including development status. A reference to internal operations was removed from the public SavvyCortex description. The share card uses the public name and existing artwork.
+The hero uses the approved headline as positioning alongside existing areas of work. The About heading reuses existing copy. Artwork, filters and project dialogs remain, including development status. A reference to internal operations was removed from the public Savvy Cortex description. The share card uses the public name and existing artwork.
 
 Main risks are responsive text at narrow widths, scripted focus changes, browser WebGL availability, external URL access from CI-like clients, and cache behavior after a future Pages publish. Keep launch approval separate from preview review.
 

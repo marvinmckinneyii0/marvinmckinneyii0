@@ -451,3 +451,21 @@ a:hover, .text-button:hover, .back-button:hover, .reset-button:hover { color: va
   .hero-photo { aspect-ratio: 16 / 9; }
   .hero-header .site-header { padding-bottom: .35rem; }
 }
+
+.project-cover .asset-placeholder {
+  color: var(--text);
+  font-size: clamp(1.25rem, 3vw, 2.4rem);
+  letter-spacing: -.025em;
+}
+.project-services { margin-bottom: 1rem; }
+.project-services summary {
+  min-height: 44px;
+  width: fit-content;
+  padding-block: .6rem;
+  color: var(--hover);
+  cursor: pointer;
+  font-size: .9375rem;
+}
+.project-services dl { margin: .35rem 0 0; font-size: .9375rem; }
+.project-services dt { margin-top: .65rem; font-weight: 700; }
+.project-services dd { margin: .2rem 0 0; color: var(--secondary-text); }

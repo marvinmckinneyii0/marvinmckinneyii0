@@ -69,3 +69,31 @@ Initial transfer was approximately 344 KiB including the illustration and three 
 | Founder-supplied images and destinations | NOT TESTED | The actual portrait, covers and destination URLs await supply. Test fixtures confirmed the replacement flow. |
 
 The updated preview scored 100 for all four Lighthouse 13.6 categories on both simulated presets. Mobile LCP was 0.9 s, CLS was 0 and TBT was 0 ms. Desktop LCP was 0.2 s, CLS was 0.003 and TBT was 0 ms. These are local lab measurements.
+
+## Strategic content correction
+
+| Requirement | Status | Evidence |
+| --- | --- | --- |
+| Exact How I Think headline | VERIFIED | Visible heading normalized to “Think Big. Start Small.” in Chromium and WebKit. |
+| Broad philosophy | VERIFIED | Source and render show Envision, Build and Evolve, followed by explicit application across five disciplines. |
+| All four Savvy Analytics offerings | VERIFIED | Four approved descriptions in the article. The native disclosure opens and closes by keyboard in both engines. |
+| Broad Savvy Analytics positioning | VERIFIED | The card describes an AI and data strategy consultancy. The existing brief retains home services as one visitor context. |
+| SAINT sole product name | VERIFIED | The SAINT heading, cover placeholder, About references and asset guide use the current name. |
+| Retired branding removed | VERIFIED | Case-insensitive source search found no former cleaning-oriented brand name or spaced variant in the website and its guides. |
+| Self-healing data infrastructure positioning | VERIFIED | The SAINT card uses the approved headline and description and identifies the initial market. |
+| SAINT development status | VERIFIED | The description says under development and the status says In development. |
+| Savvy Cortex direction | VERIFIED | The approved text describes intelligent systems and governed autonomy as development objectives. |
+| WarFox intellectual property and creative direction | VERIFIED | The approved 22nd-century premise and creative formats are present with explicit development status. |
+| Multidisciplinary biography | VERIFIED | About connects analytical foundations, entrepreneurship, intelligent systems, writing, worldbuilding and continuous learning. |
+| Active and planned work distinguished | VERIFIED | Active venture appears only on Savvy Analytics. Three remaining projects are marked In development. |
+| Portrait and cover placeholders | VERIFIED | The circular portrait and four configurable cover frames remain. The project placeholders use plain typographic labels. |
+| Existing functionality | VERIFIED | Filters, project brief, noscript email fallback, configured destinations and image replacements passed browser checks. The 36 existing brief cases passed. |
+| Approved aesthetic | VERIFIED | Desktop and mobile captures show the retained photography, ivory and obsidian sequence, and editorial type. |
+| Static art | VERIFIED | No new motion or WebGL requests in the browser checks. |
+| Responsive layout | VERIFIED | Chromium and WebKit passed at 320, 375, 390, 430, 768, 1024, 1440 and 1920 px. Axe reported zero violations in scanned Chromium states. |
+| Links and images | VERIFIED | All 16 existing link destinations and both editorial image URLs match baseline. Internal anchors and local files resolve. Images decoded in both engines. |
+| GitHub Pages compatibility | VERIFIED | Preview ran under the existing repository base path. Relative asset loading and configured fallback checks passed. |
+| Content governance | VERIFIED | The [content governance guide](CONTENT_GOVERNANCE.md) records positioning, status definitions, review and publication rules. |
+| Production deployment | VERIFIED | Changes were prepared and checked on the feature branch. The existing main branch remains the Pages source. |
+
+The actual founder-supplied cover art, portrait and destination URLs remain pending. Previously documented external and real-device limitations still apply.
