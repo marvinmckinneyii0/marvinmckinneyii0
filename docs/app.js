@@ -1,27 +1,39 @@
 'use strict';
-const projects={
-  savvy:{name:'Savvy Analytics',category:'CONSULTING & SYSTEMS',status:'Active practice',summary:'Practical AI transformation for smaller businesses.',purpose:'Connect AI and data work to a business problem people can actually recognize: an unclear decision, a slow process, or a missing capability.',focus:['AI strategy, readiness reviews, and delivery roadmaps.','Analytics, data engineering, and workflow automation.','AI-enabled websites and bounded customer experiences for HVAC and home services.'],state:'Savvy Analytics is my consulting practice. The current small-business focus is HVAC and home services, alongside AI transformation and custom software work for larger teams.'},
-  saint:{name:'SavvyClean / SAINT',category:'DATA QUALITY PRODUCT',status:'In development',summary:'A clearer foundation for reporting, operations, and AI.',purpose:'Make data quality problems visible and give people a way to review proposed cleaning and validation steps before relying on the result.',focus:['Data validation and understandable cleaning behavior.','Reviewable changes and clear human checkpoints.','Data readiness, observability, and governance as product design goals.'],state:'SAINT is an AI-assisted data cleaning and analytics SaaS currently in development.'},
-  cortex:{name:'SavvyCortex',category:'AI BUSINESS OS',status:'In development',summary:'Exploring how AI can coordinate business operations.',purpose:'Bring business objectives, knowledge, and workflows into a more coherent operating system for smaller organizations.',focus:['Coordination across business workflows and AI agents.','Clear permissions, evaluation, and human approval.','An architecture that can grow beyond an internal prototype.'],state:'SavvyCortex is a separate product initiative from SavvyClean / SAINT. It remains in development.'},
-  warfox:{name:'WarFox',category:'WORLD BUILDING & VISUAL DESIGN',status:'Ongoing creative work',summary:'An original 22nd-century universe about humanity and power.',purpose:'Explore identity, augmentation, corporate power, and the consequences of technological change through characters and a consistent speculative world.',focus:['Character development and canon continuity.','Grounded 22nd-century technology and minimalist visual design.','Writing and visual storytelling that keep human choices at the center.'],state:'WarFox is my ongoing creative project. The visual here is original architectural artwork for this portfolio, rather than a released scene or a finished product.'}
-};
-const dialog=document.getElementById('project-dialog');
-document.querySelectorAll('[data-project]').forEach(button=>button.addEventListener('click',()=>{
-  const project=projects[button.dataset.project];
-  document.getElementById('dialog-title').textContent=project.name;
-  document.getElementById('dialog-category').textContent=project.category;
-  document.getElementById('dialog-status').textContent=project.status;
-  document.getElementById('dialog-summary').textContent=project.summary;
-  document.getElementById('dialog-purpose').textContent=project.purpose;
-  document.getElementById('dialog-state').textContent=project.state;
-  document.getElementById('dialog-focus').replaceChildren(...project.focus.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
-  document.getElementById('dialog-email').href='mailto:marvinmckinneyii0@gmail.com?subject='+encodeURIComponent('Let’s talk about '+project.name);
-  document.body.classList.add('dialog-open');
-  dialog.showModal();
-}));
-document.getElementById('dialog-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>document.body.classList.remove('dialog-open'));
-dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
+
+document.querySelectorAll('[data-image]').forEach(frame => {
+  if (!frame.dataset.image.trim()) return;
+
+  const image = new Image();
+  image.alt = frame.dataset.imageAlt;
+  image.decoding = 'async';
+  image.style.objectPosition = frame.dataset.imagePosition;
+  if (frame.classList.contains('project-cover')) image.loading = 'lazy';
+  image.addEventListener('load', () => { image.classList.add('is-loaded'); }, { once: true });
+  image.addEventListener('error', () => image.remove(), { once: true });
+  // The fixed-size frame is visible before the image and remains on a load failure.
+  image.className = 'configured-image';
+  frame.append(image);
+  image.src = frame.dataset.image;
+});
+
+document.querySelectorAll('[data-project][data-destination]').forEach(project => {
+  const destination = project.dataset.destination.trim();
+  if (!/^https?:\/\//i.test(destination)) return;
+  let url;
+  try {
+    url = new URL(destination);
+  } catch {
+    return;
+  }
+
+  const title = project.querySelector('h3');
+  const link = document.createElement('a');
+  link.href = url.href;
+  link.textContent = title.textContent;
+  title.replaceChildren(link);
+});
+
+document.querySelector('.work-filters').hidden = false;
 document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{
   document.querySelectorAll('[data-filter]').forEach(b=>{b.setAttribute('aria-pressed',String(b===button));});
   let count=0;

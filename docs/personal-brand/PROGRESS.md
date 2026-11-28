@@ -22,7 +22,7 @@ ln -s "$PWD/docs" "$preview_dir/marvinmckinneyii0"
 python3 -m http.server 3000 --bind 127.0.0.1 --directory "$preview_dir"
 ```
 
-Open `http://127.0.0.1:3000/marvinmckinneyii0/`. The page's canonical URL deliberately points to production. For interactive review, filter the projects, open a detail dialog, complete and copy a brief, and play or pause the hero artwork.
+Open `http://127.0.0.1:3000/marvinmckinneyii0/`. The page's canonical URL deliberately points to production. For interactive review, filter the projects and complete and copy a brief. Use the [asset guide](ASSET_GUIDE.md) to preview portrait and cover replacements and enable project destinations.
 
 ## Launch after explicit founder approval
 
@@ -31,3 +31,7 @@ Review the feature pull request and its checks. After approval, merge into `main
 ## Next action
 
 Founder preview. Check the existing LinkedIn destination in a regular browser because external fetches returned HTTP 999. See the acceptance file for the remaining device, social and mail-client verification limits. Complete remaining launch checks only in the approved release sequence.
+
+## Founder asset update
+
+The portrait frame, four cover slots, neutral fallbacks, project destinations and two architectural photographs are ready for review. This revision replaces project dialogs with editorial copy and removes the planetary animation from the page. Portrait, official covers and official destination URLs are pending founder supply. The updated moodboard was unavailable in the workspace, so the photography and light/dark rhythm follow the written creative direction.

@@ -1,6 +1,6 @@
 # Personal Brand V1.5 acceptance criteria
 
-**Review status:** Ready for founder preview. Final acceptance awaits the external and device checks below. Production launch requires explicit approval.
+**Original refresh review status:** Ready for founder preview. Final acceptance awaits the external and device checks below. Production launch requires explicit approval.
 
 | Requirement | Status | Evidence |
 | --- | --- | --- |
@@ -29,6 +29,8 @@
 | Lighthouse performance targets | VERIFIED | Both local lab presets met the four score targets. Field INP and other real-user metrics were unavailable. |
 | Design, implementation, progress and acceptance evidence documented | VERIFIED | These four documents record the design, scope, checks and next actions. |
 
+The original verification above includes the previous project dialogs and orbital hero. The [founder asset update](#founder-asset-update) supersedes those interface checks.
+
 ## Reproducible repository checks
 
 ```sh
@@ -51,3 +53,19 @@ Lighthouse 13.6.0 and headless Chromium 156 against a local, uncompressed HTTP p
 | Desktop 1350 × 940 | 100 | 100 | 100 | 100 | 0.6 s | 0.001 | 0 ms |
 
 Initial transfer was approximately 344 KiB including the illustration and three local font files. The 704 KiB of WebGL JavaScript stayed off the initial waterfall. The mobile LCP exceeds the 2.5 s good threshold in this lab run. Field INP was unavailable. Automated accessibility scores do not establish complete WCAG conformance.
+
+## Founder asset update
+
+| Requirement | Status | Evidence |
+| --- | --- | --- |
+| Static circular portrait and neutral default | VERIFIED | 1:1 and 50% radius confirmed in Chromium and WebKit at all eight review widths. No portrait request in the default configuration. |
+| Four aligned cover placeholders and optional square format | VERIFIED | 16:9 checked in both engines at all review widths. Fixture configuration verified square framing. |
+| Configured JPG, PNG and WebP | VERIFIED | Browser tests loaded all three formats, checked alternative text, object-fit and the portrait focal point, and verified the original frame geometry. An intentionally missing cover retained the placeholder. |
+| Destination settings | VERIFIED | Empty settings produce zero project links or buttons. A fixture HTTPS destination produces a link with the same card geometry. Malformed and non-web values do not produce links. |
+| Existing filters, contact and project brief | VERIFIED | Browser checks exercised all filters and a complete brief on both engines. Existing CI script checks and 36 brief cases passed. The no-JavaScript page retains all four project features and a direct email link. |
+| Responsive and accessible updated preview | VERIFIED | Chromium and WebKit passed at 320, 375, 390, 430, 768, 1024, 1440 and 1920 px. No default application console errors. axe-core reported zero violations in Chromium at three widths and with test assets and a project link configured. Desktop and mobile renders were visually reviewed. |
+| Editorial photography and asset handoff | VERIFIED | Two optimized local Pexels photos rendered in Approach and About. Sources, licenses and exact configuration steps are recorded in the [asset guide](ASSET_GUIDE.md). |
+| Match to revised moodboard | BLOCKED | The updated moodboard was unavailable in the workspace. The published design brief supplied the creative direction for this preview. |
+| Founder-supplied images and destinations | NOT TESTED | The actual portrait, covers and destination URLs await supply. Test fixtures confirmed the replacement flow. |
+
+The updated preview scored 100 for all four Lighthouse 13.6 categories on both simulated presets. Mobile LCP was 0.9 s, CLS was 0 and TBT was 0 ms. Desktop LCP was 0.2 s, CLS was 0.003 and TBT was 0 ms. These are local lab measurements.

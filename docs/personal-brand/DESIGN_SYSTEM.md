@@ -10,7 +10,7 @@
 | Renaissance Futurism | 15% | Serif emphasis and geometric illustration connect editorial tradition with technical curiosity |
 | Afrofuturistic Modernism | 5% | A copper note in the SAINT artwork, asymmetric composition and measured geometric repetition |
 
-Marvin's name leads. His consulting practice, projects and fiction appear together in Selected work, with their current status visible. The hero uses the site's orbital illustration. The repository has no personal photograph.
+Marvin's name leads. His consulting practice, projects and fiction appear together in Selected work, with their current status visible. The hero reserves a circular, bronze-bordered frame for the founder portrait. Selected work and About use light Ivory surfaces, alternating with the dark hero, Approach and brief. Two grayscale architectural photographs sit alongside the Approach and About content.
 
 ## Tokens
 
@@ -42,6 +42,6 @@ Use a shared 82 rem maximum content width, fluid page gutters from 1 to 5 rem, a
 
 ## Components and motion
 
-Use restrained borders, rectangular controls and native elements. Bronze-filled buttons indicate a primary action or selected filter. Text links retain underlines in prose. Aim for 44 px targets, including project and dialog controls. Keep the project heading separate from the dialog button, with visible project status and a descriptive button name. Use native radio controls, fieldsets and legends for the brief.
+Use restrained borders, rectangular controls and native elements. Bronze-filled buttons indicate a primary action or selected filter. Text links retain underlines in prose. Aim for 44 px targets, including project and dialog controls. Show project status and category as text. Render project titles as links when verified destinations are configured. Standard cover frames are 16:9 and support a square crop. Use native radio controls, fieldsets and legends for the brief.
 
-The orbital image is static on load. Play motion starts the existing local WebGL scene, which stops when paused, when it leaves the viewport, or while the tab is hidden. A change to reduced motion pauses the scene. CSS transitions and smooth scrolling are disabled under reduced motion. The static image remains available when WebGL fails.
+Portrait and cover images are static. Their frames reserve space for the asset. CSS transitions for controls and smooth scrolling are disabled under reduced motion. See the [asset guide](ASSET_GUIDE.md) for file paths, crop controls and source licenses.

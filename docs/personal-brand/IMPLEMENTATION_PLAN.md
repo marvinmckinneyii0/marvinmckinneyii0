@@ -27,3 +27,7 @@ The static architecture, CI, Pages configuration, GitHub profile README, public 
 The hero uses the approved headline as positioning alongside existing areas of work. The About heading reuses existing copy. Artwork, filters and project dialogs remain, including development status. A reference to internal operations was removed from the public SavvyCortex description. The share card uses the public name and existing artwork.
 
 Main risks are responsive text at narrow widths, scripted focus changes, browser WebGL availability, external URL access from CI-like clients, and cache behavior after a future Pages publish. Keep launch approval separate from preview review.
+
+## Founder asset directive
+
+The asset directive supersedes the original orbital hero and project dialogs. The page now has a circular portrait placeholder and rectangular project covers with optional square framing. Project descriptions, categories and statuses stay visible in native HTML, and project titles become links only when a destination is configured. The existing configuration needs no build step. Files, editing steps, and editorial photo rights are in the [asset guide](ASSET_GUIDE.md).
