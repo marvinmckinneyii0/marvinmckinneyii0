@@ -5,7 +5,7 @@ The portrait and the four project records are configured in `docs/index.html`. S
 ## Founder portrait
 
 - Save the authentic photo as `docs/assets/images/profile/marvin-portrait.jpg`. Create the directory when the photo is available.
-- Use a JPG at about 800 × 800 or larger. A portrait-oriented source is also fine if it leaves room around the face for the circular crop.
+- Use a JPG at about 1200 × 1200 or larger. A portrait-oriented source is also fine if it leaves room around the face for the circular crop.
 - Set `data-image="assets/images/profile/marvin-portrait.jpg"` on `.hero-portrait`. Keep `data-image-alt="Marvin McKinney"` for a straightforward portrait.
 - Adjust `data-image-position` to move the crop. Start with `50% 45%`, then try a smaller second value if the image should show more of its upper portion. The first value controls the horizontal crop.
 - The circle is fixed at 1:1 and uses `object-fit: cover`. The browser scales the photograph proportionally. The neutral circle remains visible with an empty or missing image.
@@ -28,7 +28,7 @@ The supplied preview uses empty image and URL settings, so it makes no missing-a
 
 ## Editorial photography
 
-These two architectural photographs set the mood in Approach and About. They are separate from the portrait and official project covers. The bundled versions were converted to grayscale WebP and had their metadata removed.
+These two architectural photographs set the mood in the hero and About. They are separate from the portrait and official project covers. The bundled versions were converted to grayscale WebP and had their metadata removed.
 
 - `docs/assets/images/editorial/architecture-01.webp` comes from Su La Pyae’s [Concrete Facade of Brutalist Building](https://www.pexels.com/photo/concrete-facade-of-brutalist-building-18571275/).
 - `docs/assets/images/editorial/architecture-02.webp` comes from Thierry Caccavale’s [Brutalist Architectural Staircase in Black and White](https://www.pexels.com/photo/brutalist-architectural-staircase-in-black-and-white-35327758/).

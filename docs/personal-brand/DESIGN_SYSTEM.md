@@ -10,7 +10,7 @@
 | Renaissance Futurism | 15% | Serif emphasis and geometric illustration connect editorial tradition with technical curiosity |
 | Afrofuturistic Modernism | 5% | A copper note in the SAINT artwork, asymmetric composition and measured geometric repetition |
 
-Marvin's name leads. His consulting practice, projects and fiction appear together in Selected work, with their current status visible. The hero reserves a circular, bronze-bordered frame for the founder portrait. Selected work and About use light Ivory surfaces, alternating with the dark hero, Approach and brief. Two grayscale architectural photographs sit alongside the Approach and About content.
+Marvin's name leads. His consulting practice, projects and fiction appear together in Selected work, with their current status visible. The hero reserves a circular, bronze-bordered frame for the founder portrait. The ivory hero centers the portrait and positioning on mobile, then introduces the staircase photograph. Selected Endeavors uses graphite cover frames on Obsidian. About returns to Ivory and features the architectural façade photograph. Approach and the project brief remain available farther down the page.
 
 ## Tokens
 
