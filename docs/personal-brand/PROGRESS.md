@@ -39,3 +39,5 @@ The portrait frame, four cover slots, neutral fallbacks, project destinations an
 ## Strategic content correction
 
 The founder’s latest directive supersedes previous venture and offering copy. The homepage now contains the approved project positioning, the four offerings, the expanded philosophy and revised biography. The website’s public project records remain centralized in the existing HTML. See the [content governance guide](CONTENT_GOVERNANCE.md) for status definitions, approval and future edits.
+
+The founder approved `marvin@savvyanalytics.co` as the website contact address. The footer, direct email fallback, and generated project brief use it. The 36-case brief check verifies the new recipient.

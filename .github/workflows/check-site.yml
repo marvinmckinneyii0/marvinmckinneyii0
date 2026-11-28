@@ -55,7 +55,7 @@ jobs:
                 const brief = createBrief({ priority, context, stage });
                 assert.equal(brief.steps.length, 3);
                 const email = new URL(brief.email);
-                assert.equal(email.pathname, 'marvinmckinneyii0@gmail.com');
+                assert.equal(email.pathname, 'marvin@savvyanalytics.co');
                 assert(email.searchParams.get('body').includes(brief.text));
                 checked += 1;
               }

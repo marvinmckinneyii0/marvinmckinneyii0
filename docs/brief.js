@@ -16,7 +16,7 @@
     if(answers.stage==='scale') steps[0]='Review the existing system, its users, and the specific reliability or growth constraint.';
     const contextNote=answers.context==='home' && answers.priority==='workflow' ? 'For home services, we can look at enquiry handling, booking handoffs, or follow-up as possible starting points.' : answers.context==='home' && answers.priority==='direction' ? 'For home services, the review can start with the customer journey and the work your team repeats every day.' : 'The exact scope comes from your workflow, your data, and a conversation.';
     const text=['PROJECT BRIEF FOR MARVIN MCKINNEY','',p.title,'','Priority: '+p.label,'Context: '+context,'Stage: '+stage,'',p.description,'',contextNote,'','A first conversation could cover:',...steps.map((s,i)=>(i+1)+'. '+s),'','This is a suggested starting point; scope and feasibility need a conversation.'].join('\n');
-    return {title:p.title,description:p.description,context,stage,contextNote,steps,text,email:'mailto:marvinmckinneyii0@gmail.com?subject='+encodeURIComponent('Project conversation: '+p.title)+'&body='+encodeURIComponent('Hi Marvin,\n\nI used your project guide. Here is my starting brief:\n\n'+text+'\n\nA little more about my situation:\n')};
+    return {title:p.title,description:p.description,context,stage,contextNote,steps,text,email:'mailto:marvin@savvyanalytics.co?subject='+encodeURIComponent('Project conversation: '+p.title)+'&body='+encodeURIComponent('Hi Marvin,\n\nI used your project guide. Here is my starting brief:\n\n'+text+'\n\nA little more about my situation:\n')};
   }
   const api={createBrief,priorities,contexts,stages};
   if(typeof module!=='undefined'&&module.exports) module.exports=api;
