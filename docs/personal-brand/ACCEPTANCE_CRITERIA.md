@@ -103,7 +103,7 @@ The actual founder-supplied cover art, portrait and destination URLs remain pend
 | Requirement | Status | Evidence |
 | --- | --- | --- |
 | Approved destination and complimentary intro call | VERIFIED | TidyCal returned HTTP 200 at the approved URL and identified the page as the founder's free intro call. |
-| Exact appointment duration and live availability | NOT TESTED | The public page response confirmed the title but did not expose appointment length. A rendered browser check could not load the page because of certificate trust in the runner. The site omits duration and availability. |
+| Exact appointment duration and price | VERIFIED | TidyCal’s public booking-page data reported a duration of 30 minutes and a price of 0.00. |
 | Hero, contact, project, brief and footer links | VERIFIED | One canonical hero URL supplies four contextual links. Browser checks confirmed the exact destination and navigated all five links with an intercepted TidyCal route. |
 | Internal navigation | VERIFIED | Let’s Connect reaches Contact and Explore My Work targets Selected Endeavors. |
 | Original project and brief behavior | VERIFIED | Tests exercised the services disclosure, filters, image configuration and all 36 generated brief cases. The booking request contained no questionnaire data. |

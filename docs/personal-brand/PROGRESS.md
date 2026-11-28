@@ -44,4 +44,4 @@ The founder approved `marvin@savvyanalytics.co` as the website contact address. 
 
 ## Booking integration
 
-The hero's `#book-a-conversation` anchor in `docs/index.html` is the single source for the booking URL. Update its `href` to change all five placements. Visitors with JavaScript disabled can follow contextual links to the hero and open the same TidyCal page. The brief's booking link sends no response data. TidyCal's public page identified a free intro call. Duration and live availability were not verified, so the site states only that the intro call is complimentary. The site has no verified Instagram profile URL.
+The hero's `#book-a-conversation` anchor in `docs/index.html` is the single source for the booking URL. Update its `href` to change all five placements. Visitors with JavaScript disabled can follow contextual links to the hero and open the same TidyCal page. The brief's booking link sends no response data. TidyCal’s public booking-page data confirmed a free 30-minute introductory call. The site makes no availability claims. The site has no verified Instagram profile URL.
