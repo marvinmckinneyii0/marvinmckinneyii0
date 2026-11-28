@@ -1,5 +1,12 @@
 'use strict';
 
+// Use the hero link as the single source for booking destinations.
+const bookingLink = document.getElementById('book-a-conversation');
+document.querySelectorAll('[data-booking-link]').forEach(link => {
+  link.href = bookingLink.href;
+  link.rel = bookingLink.rel;
+});
+
 document.querySelectorAll('[data-image]').forEach(frame => {
   if (!frame.dataset.image.trim()) return;
 

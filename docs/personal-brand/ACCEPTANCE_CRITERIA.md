@@ -97,3 +97,16 @@ The updated preview scored 100 for all four Lighthouse 13.6 categories on both s
 | Production deployment | VERIFIED | Changes were prepared and checked on the feature branch. The existing main branch remains the Pages source. |
 
 The actual founder-supplied cover art, portrait and destination URLs remain pending. Previously documented external and real-device limitations still apply.
+
+## Booking integration
+
+| Requirement | Status | Evidence |
+| --- | --- | --- |
+| Approved destination and complimentary intro call | VERIFIED | TidyCal returned HTTP 200 at the approved URL and identified the page as the founder's free intro call. |
+| Exact appointment duration and live availability | NOT TESTED | The public page response confirmed the title but did not expose appointment length. A rendered browser check could not load the page because of certificate trust in the runner. The site omits duration and availability. |
+| Hero, contact, project, brief and footer links | VERIFIED | One canonical hero URL supplies four contextual links. Browser checks confirmed the exact destination and navigated all five links with an intercepted TidyCal route. |
+| Internal navigation | VERIFIED | Let’s Connect reaches Contact and Explore My Work targets Selected Endeavors. |
+| Original project and brief behavior | VERIFIED | Tests exercised the services disclosure, filters, image configuration and all 36 generated brief cases. The booking request contained no questionnaire data. |
+| Responsive layout and accessibility | VERIFIED | Chromium and WebKit checked the site at all eight widths. Axe reported zero violations in the scanned Chromium states. Desktop and mobile previews were captured. |
+| Static integration and deployment safety | VERIFIED | GitHub Pages base path works. The integration adds no booking script, embed, widget, or tracker. Review remains on the feature branch. |
+| Instagram destination | BLOCKED | The founder has not supplied a verified Instagram profile URL. LinkedIn, GitHub and email remain available. |

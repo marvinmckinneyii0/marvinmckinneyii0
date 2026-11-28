@@ -338,7 +338,10 @@ a:hover, .text-button:hover, .back-button:hover, .reset-button:hover { color: va
 
 .contact-section { background: var(--surface); padding-block: clamp(2.8rem, 6vw, 5rem) env(safe-area-inset-bottom); }
 .contact-top, .contact-links, .footer-base { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .7rem 1rem; }
-.contact-button { min-height: 48px; display: inline-flex; align-items: center; padding: .65rem 1rem; border: 1px solid var(--accent); border-radius: 2px; text-decoration: none; }
+.contact-copy { flex: 1 1 30rem; }
+.contact-intro { color: var(--secondary-text); margin-top: 1rem; max-width: 55ch; }
+.contact-action { padding-block: .75rem; }
+.contact-caption { margin-top: .55rem; color: var(--muted-text); font-size: .875rem; }
 .contact-links { margin-block: 1.15rem; overflow-wrap: anywhere; }
 .contact-links > div { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
 .footer-base { padding-block: .55rem; border-top: 1px solid var(--control-border); color: var(--secondary-text); font-size: .875rem; }
@@ -469,3 +472,8 @@ a:hover, .text-button:hover, .back-button:hover, .reset-button:hover { color: va
 .project-services dl { margin: .35rem 0 0; font-size: .9375rem; }
 .project-services dt { margin-top: .65rem; font-weight: 700; }
 .project-services dd { margin: .2rem 0 0; color: var(--secondary-text); }
+
+.hero-kicker { margin-bottom: .9rem; }
+.button-outline { background: transparent; color: var(--text); border-color: var(--control-border); }
+.button-outline:hover { color: var(--hover); border-color: var(--hover); }
+.project-services .text-link { margin-top: .4rem; }
