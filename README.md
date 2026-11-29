@@ -4,202 +4,127 @@
   </a>
 </p>
 
-# Marvin McKinney
+<p align="center">
+  <a href="https://marvinmckinneyii0.github.io/marvinmckinneyii0/">
+    <img src="./assets/interface/semantic-interface.svg" width="100%" alt="Marvin McKinney — AI systems architect and machine interlocutor. Explore the interactive portfolio.">
+  </a>
+</p><h1 align="center">Marvin McKinney</h1>
+<p align="center"><strong>AI Systems Architect · Machine Interlocutor</strong></p>
+<p align="center"><em>Think Big, Start small. &nbsp; / &nbsp; Ship · Learn · Repeat</em></p><p align="center">
+  <a href="https://marvinmckinneyii0.github.io/marvinmckinneyii0/">Interactive Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://savvyanalytics.co">Savvy Analytics</a>
+  &nbsp;·&nbsp;
+  <a href="https://tidycal.com/savvyanalyticsco/free-intro-call">Book a Conversation</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/marvin-mckinneyii/">LinkedIn</a>
+</p>00 / THE INTERFACE
+I work at the intersection of AI, business systems, data, software engineering, and human judgment.
 
-**AI systems architect · Machine interlocutor**
+I translate ambiguous problems into systems with clear responsibilities, useful intelligence, observable outcomes, and human oversight. I'm building tools for organizations that want AI to do meaningful work—and a fictional universe that explores what happens when technology reshapes institutions and people.
+
+Founder, Savvy Analytics — AI strategy, business automation, custom software, and AI implementation.
+The objective isn't more AI. It's better decisions, less friction, and systems people can understand and govern.
+
+01 / FOUR SYSTEMS IN MOTION
+<p><sub>SELECTED PROJECTS · HIGH-LEVEL PUBLIC OVERVIEW · DEVELOPMENT STATUS SUBJECT TO CHANGE</sub></p><table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · SAINT</h3>
+      <p><strong>Self-healing data intelligence</strong></p>
+      <p>A data-quality and analytics platform designed to turn fragmented files into validated, usable data and evidence-grounded insight. Deterministic transformations first; AI-assisted interpretation and bounded recovery afterward.</p>
+      <p><img src="https://img.shields.io/badge/STATUS-PRIVATE%20BETA%20DEVELOPMENT-C6A46A?style=flat-square&labelColor=252B31" alt="SAINT: private beta development"></p>
+      <p><sub>DATA QUALITY · ANALYTICS · GOVERNED INTELLIGENCE</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · SavvyCortex</h3>
+      <p><strong>AI-native business operating system</strong></p>
+      <p>An internal-first architecture for coordinating agents, workflows, business context, performance signals, and human approvals. Designed around accountable orchestration rather than unchecked autonomy.</p>
+      <p><img src="https://img.shields.io/badge/STATUS-ARCHITECTURE%20%26%20EARLY%20BUILD-7993A3?style=flat-square&labelColor=252B31" alt="SavvyCortex: architecture and early build"></p>
+      <p><sub>ORCHESTRATION · GOVERNANCE · OPERATIONS</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · FlowIQ</h3>
+      <p><strong>Workflow intelligence for smaller businesses</strong></p>
+      <p>A focused product concept for discovering operational bottlenecks, designing practical automations, connecting existing tools, and measuring the work those automations actually save.</p>
+      <p><img src="https://img.shields.io/badge/STATUS-CONCEPT%20%26%20PLANNING-7993A3?style=flat-square&labelColor=252B31" alt="FlowIQ: concept and planning"></p>
+      <p><sub>PROCESS INTELLIGENCE · INTEGRATION · AUTOMATION</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · WARFOX</h3>
+      <p><strong>Worldbuilding as systems design</strong></p>
+      <p>An original 22nd-century biopunk espionage universe. Through fiction, cinematic visual development, and speculative technology archives, it examines intelligence, power, augmentation, and human agency.</p>
+      <p><img src="https://img.shields.io/badge/STATUS-ACTIVE%20CREATIVE%20DEVELOPMENT-C6A46A?style=flat-square&labelColor=252B31" alt="WarFox: active creative development"></p>
+      <p><sub>SPECULATIVE TECHNOLOGY · STORY · INTERACTIVE WORLDS</sub></p>
+    </td>
+  </tr>
+</table><sub>These are selectively described works in progress. Private code, internal infrastructure, and unreleased product details are intentionally not linked here.</sub>
+02 / THE TECHNOLOGY BEHIND THE WORK
+The stack follows the problem—not the other way around. Core indicates technologies associated with an existing codebase or documented architecture; exploring identifies directions not presented as shipped features.
+Project	Core / documented technical direction	Exploring / planned
+SAINT	Python · FastAPI · PostgreSQL / Supabase · React · TypeScript · Docker · deterministic data validation	Evidence-grounded AI reporting · governed learning · bounded recovery
+SavvyCortex	Python · FastAPI · PostgreSQL · React · TypeScript · Docker	Agent orchestration · MCP integrations · n8n workflows · governed institutional memory
+FlowIQ	Workflow mapping · API integrations · webhooks · Python-oriented automation design	n8n · PostgreSQL · MCP · reusable automation templates
+WarFox	Structured lore / technology archives · cinematic storyboarding · digital visual production	React / TypeScript interactive experience · Unity-connected world
+
 
 <p align="center">
-  <a href="https://marvinmckinneyii0.github.io/marvinmckinneyii0/">Enter Interactive Interface</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.savvyanalytics.info">Savvy Analytics</a>
+  <img src="https://img.shields.io/badge/Python-080A0D?style=flat-square&logo=python&logoColor=E5E2D9" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-080A0D?style=flat-square&logo=fastapi&logoColor=7993A3" alt="FastAPI">
+  <img src="https://img.shields.io/badge/TypeScript-080A0D?style=flat-square&logo=typescript&logoColor=7993A3" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-080A0D?style=flat-square&logo=react&logoColor=7993A3" alt="React">
+  <img src="https://img.shields.io/badge/PostgreSQL-080A0D?style=flat-square&logo=postgresql&logoColor=E5E2D9" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-080A0D?style=flat-square&logo=docker&logoColor=7993A3" alt="Docker">
+  <img src="https://img.shields.io/badge/n8n-080A0D?style=flat-square&logo=n8n&logoColor=C6A46A" alt="n8n">
+</p>Working vocabulary: LLM applications · retrieval / knowledge systems · agent workflows · SQL · data pipelines · APIs · observability · evaluation · human-in-the-loop controls.
+03 / THE THROUGH-LINE
+System	Question I am exploring
+SAINT	How do we make data dependable enough to act on?
+FlowIQ	How do we turn repetitive work into measurable, useful workflows?
+SavvyCortex	How do we coordinate intelligent systems without losing accountability?
+WarFox	What happens to humanity when these technologies mature?
+
+
+Data → workflows → organizational intelligence → possible futures.
+04 / OPERATING PRINCIPLES
+1. Intelligence should lead to accountable action.
+2. Deterministic evidence before persuasive output.
+3. Automation should remove friction, not human agency.
+4. Agent autonomy needs policy, observability, and meaningful human control.
+5. The future should feel designed—not merely generated.
+05 / CURRENT FOCUS
+- Build and validate practical AI systems with measurable business value.
+- Turn prototypes into dependable products through testing, security, and clear product boundaries.
+- Develop original intellectual property across software, research, and speculative fiction.
+- Keep learning in public selectively while protecting customer data and unfinished work.
+<details>
+<summary><strong>Selected public engineering work</strong></summary>
+Area	Repositories
+AI engineering	AI Engineering Hub · Document Analyzer
+Data systems	National Emissions Registry Dashboard · Python Projects
+Business automation	Travefy / HubSpot RevOps · Attio RevOps
+
+
+</details>06 / CONNECT
+I lead Savvy Analytics, working on AI strategy, business solutions and automation, custom software, and AI implementation. Open to thoughtful conversations about systems, products, and the practical future of intelligent work.
+<p align="center">
+  <a href="https://tidycal.com/savvyanalyticsco/free-intro-call"><img src="https://img.shields.io/badge/BOOK%20AN%20INTRO%20CALL-C6A46A?style=for-the-badge&labelColor=080A0D&color=C6A46A" alt="Book an intro call"></a>
+  &nbsp;
+  <a href="https://savvyanalytics.co"><img src="https://img.shields.io/badge/SAVVY%20ANALYTICS-7993A3?style=for-the-badge&labelColor=080A0D" alt="Visit Savvy Analytics"></a>
+</p><p align="center">
+  <a href="https://marvinmckinneyii0.github.io/marvinmckinneyii0/">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/marvin-mckinneyii/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/marvinmckinneyii0">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="./Marvin%20McKinney%20Resume%202025.pdf">Résumé</a>
-</p>
-
----
-
-## `01` — Interface
-
-I work at the boundary between artificial intelligence, business systems, data, and human judgment.
-
-I design operating systems for AI-native organizations—giving intelligent agents the context, structure, policy, and meaningful work required to become dependable parts of an organization.
-
-Sometimes called an **AI whisperer**. More precisely: I interpret, architect, and orchestrate intelligent systems.
-
-|  |  |
-|:--|:--|
-| **INTERFACE STATUS** | Open to strategic conversations |
-| **CURRENT SIGNAL** | AI-native business operations |
-| **PRIMARY FUNCTION** | Translation → architecture → execution |
-| **OPERATING MODE** | Strategy / systems / implementation |
-| **ORGANIZATIONAL ROLE** | Principal Consultant · Savvy Analytics |
-
-> The objective is not more AI. It is a clearer relationship between machine capability, organizational intent, and accountable action.
-
----
-
-## `02` — Interpretation Layer
-
-Organizations rarely arrive with a clean technical problem. They arrive with fragmented processes, uneven data, competing priorities, and an incomplete picture of what intelligent systems should be allowed to do.
-
-My work is to resolve that ambiguity into systems that people can understand, govern, and use:
-
-| Layer | Function |
-|:--|:--|
-| **INTERPRET** | AI strategy, business-process analysis, and executive-to-technical translation |
-| **ARCHITECT** | Agent workflows, data systems, knowledge structures, and system boundaries |
-| **OPERATIONALIZE** | Automation, integration, implementation oversight, and meaningful agent work |
-| **OBSERVE** | Analytics, workflow evaluation, data quality, and responsible system behavior |
-| **GOVERN** | Human authority, legibility, policy, and accountable decision paths |
-
-The technical work matters. So does knowing what the system means inside the organization that depends on it.
-
----
-
-## `03` — Constructed Systems
-
-### Primary systems
-
-#### Savvy Analytics
-
-|  |  |
-|:--|:--|
-| **SYSTEM** | [Savvy Analytics](https://www.savvyanalytics.info) |
-| **FUNCTION** | AI strategy, consulting, and development for SMEs |
-| **STATE** | Public practice |
-| **ROLE** | Principal Consultant |
-| **ARCHITECTURE** | Strategy → systems → implementation |
-| **SIGNAL** | Thoughtful, responsible AI transformation |
-
-#### SavvyCortex
-
-|  |  |
-|:--|:--|
-| **SYSTEM** | SavvyCortex |
-| **FUNCTION** | AI-native SaaS system |
-| **STATE** | Listed initiative |
-| **ROLE** | Systems architect |
-| **ARCHITECTURE** | Data, intelligence, and operational workflows |
-| **SIGNAL** | Moving AI from isolated capability toward coordinated infrastructure |
-
-### Speculative system
-
-#### WarFox
-
-|  |  |
-|:--|:--|
-| **SYSTEM** | WarFox |
-| **FUNCTION** | Speculative systems design, future technology analysis, and worldbuilding |
-| **STATE** | Selected practice |
-| **ROLE** | Systems designer / worldbuilder |
-| **ARCHITECTURE** | Speculative institutions, future technology, and long-horizon scenarios |
-| **SIGNAL** | Using fiction to test relationships between technology, power, continuity, and human judgment |
-
-### Field systems
-
-| Domain | Public work |
-|:--|:--|
-| **AI agents & retrieval** | [Document Analyzer](https://github.com/marvinmckinneyii0/llm-document-analysis) · [AI Engineering Hub](https://github.com/marvinmckinneyii0/ai_engineering_hub) · [Agentic Dashboard — forthcoming](https://github.com/marvinmckinneyii0/agentic-dashboard) |
-| **Data analysis** | [National Emissions Registry Dashboard](https://github.com/marvinmckinneyii0/National-Emissions-Registry-NER-Dashboard) · [Mutual Fund Analysis](https://github.com/marvinmckinneyii0/mutual-fund-analysis) · [ETL Builder — forthcoming](https://github.com/marvinmckinneyii0/etl-builder) |
-| **Data engineering** | [ETL Pandas Transformations](https://github.com/marvinmckinneyii0/RTX-Docs) · [Python Projects](https://github.com/marvinmckinneyii0/Marvin-Python-Projects) |
-| **Automation** | [Travefy → HubSpot RevOps Workflow](https://github.com/marvinmckinneyii0/n8n_travefy_churn_prediction) · [Attio RevOps Workflow](https://github.com/marvinmckinneyii0/RevOps_Attio_Engagement-) · [MCP + n8n — forthcoming](https://github.com/marvinmckinneyii0/mcp-n8n) |
-| **SaaS systems** | FlowIQ · [AI Audit Generator](https://github.com/marvinmckinneyii0/ai-audit-generator) · [SaaS Projects — forthcoming](https://github.com/marvinmckinneyii0/saas_projects) · [AI Cleaner — forthcoming](https://github.com/marvinmckinneyii0/ai-cleaner) |
-| **Web interfaces** | [Interview Preparation Project](https://github.com/marvinmckinneyii0/interview_prep_webpage) |
-
----
-
-## `04` — Machine Vocabulary
-
-Technologies are most useful when described by the function they perform inside a system.
-
-| System anatomy | Working vocabulary |
-|:--|:--|
-| **REASONING** | Agentic AI systems · retrieval-augmented workflows · document analysis · context design |
-| **MEMORY** | SQL · structured data · retrieval workflows · organizational knowledge |
-| **PERCEPTION** | Python · Databricks · analytics · data pipelines · signal extraction |
-| **ACTION** | FastAPI · Node.js · n8n · APIs · workflow automation · system integration |
-| **INFRASTRUCTURE** | Azure · Docker · PostgreSQL · TypeScript · JavaScript |
-| **INTERFACE** | React · Vite · decision-oriented data products |
-| **OBSERVATION** | Data quality · analytics · workflow evaluation · responsible AI practice |
-
----
-
-## `05` — Operating Principles
-
-|  |  |
-|:--|:--|
-| `01` | **Intelligence must produce accountable action.** |
-| `02` | **Automation should remove friction, not human agency.** |
-| `03` | **An agent without memory is a tool, not a collaborator.** |
-| `04` | **Systems should remain legible to the people they affect.** |
-| `05` | **The future should feel designed—not merely generated.** |
-
----
-
-## `06` — Current Signal
-
-<sub>STATIC RESEARCH SNAPSHOT · MANUALLY CURATED</sub>
-
-- **AI-native business operations** — how agents become reliable participants in real organizational work.
-- **Agent orchestration** — coordinating context, responsibilities, tools, and human authority.
-- **Organizational intelligence** — turning fragmented data and knowledge into usable institutional memory.
-- **Data quality and observability** — making system behavior visible before it becomes consequential.
-- **Human-machine decision systems** — designing the boundary between prediction, recommendation, and judgment.
-
----
-
-## `07` — Contact Protocol
-
-| Intent | Destination |
-|:--|:--|
-| **INITIATE A STRATEGIC CONVERSATION** | [Savvy Analytics](https://www.savvyanalytics.info) |
-| **ACCESS PROFESSIONAL NETWORK** | [LinkedIn — Marvin McKinney](https://www.linkedin.com/in/marvin-mckinneyii/) |
-| **VIEW PUBLIC SYSTEMS** | [GitHub — marvinmckinneyii0](https://github.com/marvinmckinneyii0) |
-| **REVIEW PROFESSIONAL HISTORY** | [Marvin McKinney résumé](./Marvin%20McKinney%20Resume%202025.pdf) |
-
----
-
-## Production Continuity
-
-<sub>CONSISTENT PUBLIC OUTPUT · LONG-HORIZON PRACTICE</sub>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=marvinmckinneyii0&theme=github-dark-blue&hide_border=true&v=20260728" alt="Marvin McKinney's GitHub contribution streak" height="165">
-</p>
-
----
-
-<details>
-<summary><strong>Repository telemetry</strong></summary>
+</p><details>
+<summary><strong>Public GitHub activity</strong></summary>
 <br>
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marvinmckinneyii0&theme=github-dark&radius=4&area=true&hide_border=true" alt="Marvin McKinney's GitHub contribution activity graph" width="100%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marvinmckinneyii0&theme=github-dark&radius=4&area=true&hide_border=true" alt="Public GitHub contribution activity" width="100%">
 </p>
+</details><p align="center"><sub>INTERFACE / MM-01 &nbsp;·&nbsp; THINK BIG, START SMALL &nbsp;·&nbsp; HUMAN JUDGMENT REMAINS IN THE LOOP</sub></p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marvinmckinneyii0&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true" alt="Marvin McKinney's GitHub statistics" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marvinmckinneyii0&layout=compact&theme=github_dark&langs_count=8&hide_border=true" alt="Most-used languages across Marvin McKinney's public GitHub repositories" height="165">
-</p>
 
-</details>
-
-<details>
-<summary><strong>Recent public activity</strong></summary>
-<br>
-
-<!--START_SECTION:activity-->
-<!-- A GitHub Action may insert recent pull requests, issues, reviews, and comments here. -->
-<!--END_SECTION:activity-->
-
-</details>
-
-<br>
-
-<p align="center">
-  <sub>INTERFACE / MM-01 &nbsp;·&nbsp; HUMAN JUDGMENT REMAINS IN THE LOOP</sub>
-</p>
