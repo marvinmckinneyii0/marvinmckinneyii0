@@ -1,4 +1,3 @@
-
 <p align="center">
   <a href="https://marvinmckinneyii0.github.io/marvinmckinneyii0/">
     <img src="./assets/interface/semantic-interface.svg" width="100%" alt="Marvin McKinney — AI systems architect and machine interlocutor. Explore the interactive portfolio.">
@@ -25,75 +24,95 @@ The objective isn't more AI. It's better decisions, less friction, and systems p
 <p><sub>SELECTED PROJECTS · HIGH-LEVEL PUBLIC OVERVIEW · DEVELOPMENT STATUS SUBJECT TO CHANGE</sub></p><table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · SAINT</h3>
+      <p><img src="https://img.shields.io/badge/01%20/%20SAINT-7993A3?style=flat-square" alt="01 / SAINT"></p>
       <p><strong>Self-healing data intelligence</strong></p>
       <p>A data-quality and analytics platform designed to turn fragmented files into validated, usable data and evidence-grounded insight. Deterministic transformations first; AI-assisted interpretation and bounded recovery afterward.</p>
-      <p><img src="https://img.shields.io/badge/STATUS-PRIVATE%20BETA%20DEVELOPMENT-C6A46A?style=flat-square&labelColor=252B31" alt="SAINT: private beta development"></p>
+      <p><img src="https://img.shields.io/badge/STATUS-PRIVATE%20BETA%20DEVELOPMENT-7993A3?style=flat-square&labelColor=252B31" alt="SAINT: private beta development"></p>
       <p><sub>DATA QUALITY · ANALYTICS · GOVERNED INTELLIGENCE</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · SavvyCortex</h3>
+      <p><img src="https://img.shields.io/badge/02%20/%20SAVVYCORTEX-C6A46A?style=flat-square" alt="02 / SAVVYCORTEX"></p>
       <p><strong>AI-native business operating system</strong></p>
       <p>An internal-first architecture for coordinating agents, workflows, business context, performance signals, and human approvals. Designed around accountable orchestration rather than unchecked autonomy.</p>
-      <p><img src="https://img.shields.io/badge/STATUS-ARCHITECTURE%20%26%20EARLY%20BUILD-7993A3?style=flat-square&labelColor=252B31" alt="SavvyCortex: architecture and early build"></p>
+      <p><img src="https://img.shields.io/badge/STATUS-ARCHITECTURE%20%26%20EARLY%20BUILD-C6A46A?style=flat-square&labelColor=252B31" alt="SavvyCortex: architecture and early build"></p>
       <p><sub>ORCHESTRATION · GOVERNANCE · OPERATIONS</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · FlowIQ</h3>
+      <p><img src="https://img.shields.io/badge/03%20/%20FLOWIQ-6D9C89?style=flat-square" alt="03 / FLOWIQ"></p>
       <p><strong>Workflow intelligence for smaller businesses</strong></p>
       <p>A focused product concept for discovering operational bottlenecks, designing practical automations, connecting existing tools, and measuring the work those automations actually save.</p>
-      <p><img src="https://img.shields.io/badge/STATUS-CONCEPT%20%26%20PLANNING-7993A3?style=flat-square&labelColor=252B31" alt="FlowIQ: concept and planning"></p>
+      <p><img src="https://img.shields.io/badge/STATUS-CONCEPT%20%26%20PLANNING-6D9C89?style=flat-square&labelColor=252B31" alt="FlowIQ: concept and planning"></p>
       <p><sub>PROCESS INTELLIGENCE · INTEGRATION · AUTOMATION</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · WARFOX</h3>
+      <p><img src="https://img.shields.io/badge/04%20/%20WARFOX-967581?style=flat-square" alt="04 / WARFOX"></p>
       <p><strong>Worldbuilding as systems design</strong></p>
       <p>An original 22nd-century biopunk espionage universe. Through fiction, cinematic visual development, and speculative technology archives, it examines intelligence, power, augmentation, and human agency.</p>
-      <p><img src="https://img.shields.io/badge/STATUS-ACTIVE%20CREATIVE%20DEVELOPMENT-C6A46A?style=flat-square&labelColor=252B31" alt="WarFox: active creative development"></p>
+      <p><img src="https://img.shields.io/badge/STATUS-ACTIVE%20CREATIVE%20DEVELOPMENT-967581?style=flat-square&labelColor=252B31" alt="WarFox: active creative development"></p>
       <p><sub>SPECULATIVE TECHNOLOGY · STORY · INTERACTIVE WORLDS</sub></p>
     </td>
   </tr>
 </table><sub>These are selectively described works in progress. Private code, internal infrastructure, and unreleased product details are intentionally not linked here.</sub>
 02 / THE TECHNOLOGY BEHIND THE WORK
-The stack follows the problem—not the other way around. Core indicates technologies associated with an existing codebase or documented architecture; exploring identifies directions not presented as shipped features.
-Project	Core / documented technical direction	Exploring / planned
-SAINT	Python · FastAPI · PostgreSQL / Supabase · React · TypeScript · Docker · deterministic data validation	Evidence-grounded AI reporting · governed learning · bounded recovery
-SavvyCortex	Python · FastAPI · PostgreSQL · React · TypeScript · Docker	Agent orchestration · MCP integrations · n8n workflows · governed institutional memory
-FlowIQ	Workflow mapping · API integrations · webhooks · Python-oriented automation design	n8n · PostgreSQL · MCP · reusable automation templates
-WarFox	Structured lore / technology archives · cinematic storyboarding · digital visual production	React / TypeScript interactive experience · Unity-connected world
+The stack follows the problem—not the other way around. Documented architecture does not imply that every component has shipped. Proposed technologies are research or development directions.
+<img src="https://img.shields.io/badge/01%20/%20SAINT-7993A3?style=flat-square" alt="01 / SAINT"> · Data Intelligence
+Documented architecture
+<p><img src="https://img.shields.io/badge/Python-7993A3?style=flat-square&logo=python&logoColor=080A0D" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-7993A3?style=flat-square&logo=fastapi&logoColor=080A0D" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-7993A3?style=flat-square&logo=postgresql&logoColor=080A0D" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Supabase-7993A3?style=flat-square&logo=supabase&logoColor=080A0D" alt="Supabase"> <img src="https://img.shields.io/badge/React-7993A3?style=flat-square&logo=react&logoColor=080A0D" alt="React"> <img src="https://img.shields.io/badge/TypeScript-7993A3?style=flat-square&logo=typescript&logoColor=080A0D" alt="TypeScript"> <img src="https://img.shields.io/badge/Docker-7993A3?style=flat-square&logo=docker&logoColor=080A0D" alt="Docker"></p>
+Focus: Deterministic validation and data pipelines.
+Exploring: Evidence-grounded reporting · bounded recovery · governed learning.
+<img src="https://img.shields.io/badge/02%20/%20SAVVYCORTEX-C6A46A?style=flat-square" alt="02 / SAVVYCORTEX"> · Organizational Intelligence
+Documented architecture
+<p><img src="https://img.shields.io/badge/Python-C6A46A?style=flat-square&logo=python&logoColor=080A0D" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-C6A46A?style=flat-square&logo=fastapi&logoColor=080A0D" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-C6A46A?style=flat-square&logo=postgresql&logoColor=080A0D" alt="PostgreSQL"> <img src="https://img.shields.io/badge/React-C6A46A?style=flat-square&logo=react&logoColor=080A0D" alt="React"> <img src="https://img.shields.io/badge/TypeScript-C6A46A?style=flat-square&logo=typescript&logoColor=080A0D" alt="TypeScript"> <img src="https://img.shields.io/badge/Docker-C6A46A?style=flat-square&logo=docker&logoColor=080A0D" alt="Docker"></p>
+Focus: Governed orchestration and operational context.
+Exploring: MCP · n8n · agent coordination · institutional memory.
+<img src="https://img.shields.io/badge/03%20/%20FLOWIQ-6D9C89?style=flat-square" alt="03 / FLOWIQ"> · Workflow Intelligence
+Proposed technical direction
+<p><img src="https://img.shields.io/badge/Python-6D9C89?style=flat-square&logo=python&logoColor=080A0D" alt="Python"> <img src="https://img.shields.io/badge/n8n-6D9C89?style=flat-square&logo=n8n&logoColor=080A0D" alt="n8n"> <img src="https://img.shields.io/badge/REST%20APIs-6D9C89?style=flat-square" alt="REST APIs"> <img src="https://img.shields.io/badge/Webhooks-6D9C89?style=flat-square" alt="Webhooks"> <img src="https://img.shields.io/badge/PostgreSQL-6D9C89?style=flat-square&logo=postgresql&logoColor=080A0D" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MCP-6D9C89?style=flat-square" alt="MCP"></p>
+Focus: Workflow mapping and integration design.
+Exploring: Reusable automation templates · process optimization · measurable efficiency.
+<img src="https://img.shields.io/badge/04%20/%20WARFOX-967581?style=flat-square" alt="04 / WARFOX"> · Speculative Systems
+Creative practice / planned digital stack
+<p><img src="https://img.shields.io/badge/React-967581?style=flat-square&logo=react&logoColor=080A0D" alt="React"> <img src="https://img.shields.io/badge/TypeScript-967581?style=flat-square&logo=typescript&logoColor=080A0D" alt="TypeScript"> <img src="https://img.shields.io/badge/Unity%20%28planned%29-967581?style=flat-square&logo=unity&logoColor=080A0D" alt="Unity (planned)"> <img src="https://img.shields.io/badge/Digital%20production-967581?style=flat-square" alt="Digital production"></p>
+Focus: Structured lore, technology archives and cinematic storyboarding.
+Exploring: Interactive worldbuilding · speculative biotechnology · future institutions.
+<details>
+<summary><strong>Shared engineering vocabulary — by capability</strong></summary>Capability	Technical vocabulary
+Intelligence	LLM applications · retrieval · agent workflows
+Data	SQL · pipelines · validation · knowledge systems
+Integration	APIs · webhooks · workflow automation
+Governance	Observability · evaluation · human-in-the-loop controls
 
 
+</details>03 / THE THROUGH-LINE
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-080A0D?style=flat-square&logo=python&logoColor=E5E2D9" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-080A0D?style=flat-square&logo=fastapi&logoColor=7993A3" alt="FastAPI">
-  <img src="https://img.shields.io/badge/TypeScript-080A0D?style=flat-square&logo=typescript&logoColor=7993A3" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-080A0D?style=flat-square&logo=react&logoColor=7993A3" alt="React">
-  <img src="https://img.shields.io/badge/PostgreSQL-080A0D?style=flat-square&logo=postgresql&logoColor=E5E2D9" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-080A0D?style=flat-square&logo=docker&logoColor=7993A3" alt="Docker">
-  <img src="https://img.shields.io/badge/n8n-080A0D?style=flat-square&logo=n8n&logoColor=C6A46A" alt="n8n">
-</p>Working vocabulary: LLM applications · retrieval / knowledge systems · agent workflows · SQL · data pipelines · APIs · observability · evaluation · human-in-the-loop controls.
-03 / THE THROUGH-LINE
-System	Question I am exploring
-SAINT	How do we make data dependable enough to act on?
-FlowIQ	How do we turn repetitive work into measurable, useful workflows?
-SavvyCortex	How do we coordinate intelligent systems without losing accountability?
-WarFox	What happens to humanity when these technologies mature?
+  <img src="https://img.shields.io/badge/SAINT-7993A3?style=flat-square" alt="SAINT"> &nbsp; → &nbsp; <img src="https://img.shields.io/badge/FLOWIQ-6D9C89?style=flat-square" alt="FLOWIQ"> &nbsp; → &nbsp; <img src="https://img.shields.io/badge/SAVVYCORTEX-C6A46A?style=flat-square" alt="SAVVYCORTEX"> &nbsp; → &nbsp; <img src="https://img.shields.io/badge/WARFOX-967581?style=flat-square" alt="WARFOX">
+</p>System	Central question
+<img src="https://img.shields.io/badge/SAINT-7993A3?style=flat-square" alt="SAINT">	How do we make data dependable enough to act on?
+<img src="https://img.shields.io/badge/FlowIQ-6D9C89?style=flat-square" alt="FlowIQ">	How do we make repetitive work measurable and useful?
+<img src="https://img.shields.io/badge/SavvyCortex-C6A46A?style=flat-square" alt="SavvyCortex">	How do we coordinate intelligence without losing accountability?
+<img src="https://img.shields.io/badge/WarFox-967581?style=flat-square" alt="WarFox">	What happens to humanity when these technologies mature?
 
 
-Data → workflows → organizational intelligence → possible futures.
+<p align="center"><sub>DATA → WORKFLOWS → ORGANIZATIONAL INTELLIGENCE → POSSIBLE FUTURES</sub></p><sub>Conceptual relationship, not a claim of technical integration.</sub>
 04 / OPERATING PRINCIPLES
-1. Intelligence should lead to accountable action.
-2. Deterministic evidence before persuasive output.
-3. Automation should remove friction, not human agency.
-4. Agent autonomy needs policy, observability, and meaningful human control.
-5. The future should feel designed—not merely generated.
+Principle	Commitment
+01 · Accountability	Intelligence should lead to accountable action.
+02 · Evidence	Deterministic evidence before persuasive output.
+03 · Human agency	Automation should remove friction, not human agency.
+04 · Governance	Autonomy needs policy, observability, and meaningful human control.
+05 · Intentional design	The future should feel designed—not merely generated.
+
+
 05 / CURRENT FOCUS
-- Build and validate practical AI systems with measurable business value.
-- Turn prototypes into dependable products through testing, security, and clear product boundaries.
-- Develop original intellectual property across software, research, and speculative fiction.
-- Keep learning in public selectively while protecting customer data and unfinished work.
+Priority	Objective
+Build & validate	Practical AI systems with measurable business value.
+Productize	Dependable products through testing, security, and clear boundaries.
+Create	Original intellectual property across software, research, and speculative fiction.
+Protect	Selective public learning while protecting customer data and unfinished work.
+
+
 <details>
 <summary><strong>Selected public engineering work</strong></summary>
 Area	Repositories
