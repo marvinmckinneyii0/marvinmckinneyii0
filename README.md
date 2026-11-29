@@ -1,8 +1,3 @@
-<p align="center">
-  <a href="https://marvinmckinneyii0.github.io/marvinmckinneyii0/">
-    <img src="./assets/interface/semantic-interface.svg" alt="Marvin McKinney — AI systems architect and machine interlocutor. Open the interactive interface mapping strategy, architecture, and execution." width="100%">
-  </a>
-</p>
 
 <p align="center">
   <a href="https://marvinmckinneyii0.github.io/marvinmckinneyii0/">
