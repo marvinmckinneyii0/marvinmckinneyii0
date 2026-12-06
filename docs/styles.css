@@ -477,3 +477,5 @@ a:hover, .text-button:hover, .back-button:hover, .reset-button:hover { color: va
 .button-outline { background: transparent; color: var(--text); border-color: var(--control-border); }
 .button-outline:hover { color: var(--hover); border-color: var(--hover); }
 .project-services .text-link { margin-top: .4rem; }
+
+.about-links { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }

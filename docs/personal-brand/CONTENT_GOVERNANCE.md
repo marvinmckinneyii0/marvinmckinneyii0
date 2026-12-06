@@ -32,3 +32,13 @@ Founder approval is required for new claims, metrics, commitments, venture statu
 3. Add founder-supplied assets and verified URLs using the [asset guide](ASSET_GUIDE.md). Leave absent values empty. Test both the placeholder and configured states.
 4. Render at mobile and desktop widths. Verify headings, wrapping, keyboard controls, filters, brief, assets and links.
 5. Submit the feature branch for founder review. Publish only after explicit approval.
+
+## Voyage Dallas interview
+
+Add a secondary text link in the About section near “More on LinkedIn.” Use the label “Read my Voyage Dallas interview” and link to the publisher’s article URL without campaign or social tracking parameters.
+
+```html
+<a class="text-link" href="https://voyagedallas.com/interview/hidden-gems-meet-marvin-mckinney-of-savvy-analytics/">Read my Voyage Dallas interview</a>
+```
+
+If a date is useful, credit Voyage Dallas and use the article’s publication date, July 18, 2024. Present the interview as press coverage. Keep current venture positioning grounded in the founder-approved copy even where the interview describes an earlier period. Verify the link at mobile and desktop widths before publishing.
